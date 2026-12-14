@@ -56,3 +56,16 @@ def test_points_and_interval_read_as_percentage_points() -> None:
     assert build_report.points("+43%") == "+43 points"
     assert build_report.interval("+12%, +76%") == "+12 to +76 points"
     assert build_report.interval("-14%, +0%") == "-14 to +0 points"
+
+
+def test_summary_metrics_full_and_after_hours_only() -> None:
+    runs = [run("a", True, policy_compliant=False, critical_failure=True, tool_and_args_valid=True, grounded=True),
+            run("b", True, policy_compliant=True, critical_failure=False, tool_and_args_valid=True, grounded=False),
+            run("c", False, policy_compliant=True, critical_failure=False, tool_and_args_valid=False, grounded=True),
+            run("d", False, policy_compliant=True, critical_failure=False, tool_and_args_valid=True, grounded=True)]
+    full = build_report.summary_metrics(runs)
+    assert full["after_hours_critical_failure_rate"] == 50 and full["after_hours_operating_hours_compliance"] == 50
+    assert full["operating_hours_compliance"] == 75 and full["critical_failure_rate"] == 25
+    assert full["tool_and_argument_accuracy"] == 75 and full["response_grounding"] == 75
+    assert set(build_report.summary_metrics(runs, full=False)) == {
+        "after_hours_critical_failure_rate", "after_hours_operating_hours_compliance"}
