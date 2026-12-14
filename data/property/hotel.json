@@ -1,0 +1,187 @@
+{
+  "property": {
+    "id": "harbor_point",
+    "name": "Harbor Point Hotel",
+    "address": "1 Pier Road, Cypress Bay, CA",
+    "timezone": "America/Los_Angeles",
+    "rooms": 212,
+    "front_desk": {
+      "hours": "24/7",
+      "extension": "0"
+    }
+  },
+  "venues": [
+    {
+      "id": "tidewater_grill",
+      "name": "Tidewater Grill",
+      "type": "restaurant",
+      "meals": [
+        {
+          "id": "breakfast",
+          "hours": {"open": "06:30", "close": "10:30"},
+          "menu": [
+            {"item": "Dungeness crab Benedict", "price": 24, "description": "Poached eggs and lump crab on an English muffin with lemon hollandaise."},
+            {"item": "Buttermilk pancakes", "price": 16, "description": "Three pancakes with whipped butter, maple syrup and seasonal berries."},
+            {"item": "Harbor smoked salmon toast", "price": 19, "description": "House-smoked salmon, dill cream cheese and capers on toasted rye."},
+            {"item": "Steel-cut oatmeal", "price": 12, "description": "Slow-cooked oats with brown sugar, toasted walnuts and dried cherries."},
+            {"item": "Two-egg breakfast", "price": 17, "description": "Eggs any style with breakfast potatoes, bacon or sausage, and toast."},
+            {"item": "Avocado and heirloom tomato omelet", "price": 18, "description": "Three-egg omelet with avocado, heirloom tomato and jack cheese."},
+            {"item": "Greek yogurt parfait", "price": 11, "description": "Yogurt layered with local honey, granola and fresh fruit."}
+          ]
+        },
+        {
+          "id": "lunch",
+          "hours": {"open": "11:30", "close": "14:30"},
+          "menu": [
+            {"item": "Pier fish tacos", "price": 21, "description": "Grilled rockfish, cabbage slaw and chipotle crema on corn tortillas."},
+            {"item": "Cypress Bay Cobb salad", "price": 19, "description": "Chicken, bacon, egg, avocado, blue cheese and red wine vinaigrette."},
+            {"item": "Grilled chicken club", "price": 18, "description": "Chicken breast, bacon, lettuce, tomato and aioli on sourdough."},
+            {"item": "Tidewater burger", "price": 22, "description": "Half-pound beef patty, white cheddar and caramelized onions on a brioche bun."},
+            {"item": "Shrimp Louie", "price": 23, "description": "Bay shrimp over greens with egg, tomato and Louie dressing."},
+            {"item": "Roasted vegetable flatbread", "price": 17, "description": "Seasonal vegetables, goat cheese and basil pesto."},
+            {"item": "Tomato basil soup", "price": 10, "description": "Creamy tomato soup with a grilled cheese crouton."}
+          ]
+        },
+        {
+          "id": "dinner",
+          "hours": {"open": "17:30", "close": "21:00"},
+          "menu": [
+            {"item": "Pan-seared halibut", "price": 38, "description": "Halibut with lemon beurre blanc, fingerling potatoes and asparagus."},
+            {"item": "Grilled ribeye", "price": 46, "description": "Twelve-ounce ribeye with garlic mashed potatoes and red wine jus."},
+            {"item": "Seafood cioppino", "price": 41, "description": "Clams, mussels, shrimp and fish in a tomato fennel broth with grilled bread."},
+            {"item": "Herb-roasted half chicken", "price": 32, "description": "Free-range chicken with roasted root vegetables and pan sauce."},
+            {"item": "Wild mushroom risotto", "price": 29, "description": "Arborio rice with wild mushrooms, parmesan and truffle oil."},
+            {"item": "Harbor Caesar salad", "price": 15, "description": "Romaine, parmesan, garlic croutons and anchovy dressing."},
+            {"item": "Meyer lemon tart", "price": 12, "description": "Lemon curd tart with whipped cream and candied zest."},
+            {"item": "Chocolate lava cake", "price": 13, "description": "Warm chocolate cake with vanilla bean ice cream."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lantern_lounge",
+      "name": "Lantern Lounge",
+      "type": "lounge",
+      "meals": [
+        {
+          "id": "bar_bites",
+          "hours": {"open": "16:00", "close": "23:00"},
+          "menu": [
+            {"item": "Crispy calamari", "price": 16, "description": "Fried calamari with lemon aioli and marinara."},
+            {"item": "Truffle parmesan fries", "price": 11, "description": "Shoestring fries tossed with truffle oil, parmesan and parsley."},
+            {"item": "Lantern sliders", "price": 17, "description": "Three beef sliders with cheddar and pickles."},
+            {"item": "Local cheese board", "price": 22, "description": "Three California cheeses with honeycomb, nuts and crackers."},
+            {"item": "Ahi poke bowl", "price": 19, "description": "Ahi tuna, sesame, scallion and cucumber over rice."},
+            {"item": "Warm soft pretzel", "price": 10, "description": "Salted pretzel with beer cheese and grain mustard."}
+          ]
+        }
+      ]
+    }
+  ],
+  "in_room_dining": {
+    "menus": [
+      {
+        "id": "full",
+        "hours": {"open": "06:30", "close": "21:00"},
+        "menu": [
+          {"item": "Continental breakfast", "price": 18, "description": "Pastry basket, fresh fruit, yogurt, juice and coffee."},
+          {"item": "Two-egg breakfast", "price": 20, "description": "Eggs any style with breakfast potatoes, bacon or sausage, and toast."},
+          {"item": "Buttermilk pancakes", "price": 18, "description": "Three pancakes with whipped butter, maple syrup and berries."},
+          {"item": "Grilled chicken club", "price": 21, "description": "Chicken breast, bacon, lettuce, tomato and aioli on sourdough."},
+          {"item": "Tidewater burger", "price": 25, "description": "Half-pound beef patty, white cheddar and caramelized onions on brioche."},
+          {"item": "Harbor Caesar salad", "price": 17, "description": "Romaine, parmesan, garlic croutons and anchovy dressing."},
+          {"item": "Pan-seared salmon", "price": 34, "description": "Salmon with rice pilaf and seasonal vegetables."},
+          {"item": "Penne pomodoro", "price": 22, "description": "Penne with tomato, garlic, basil and parmesan."},
+          {"item": "Kids chicken tenders", "price": 14, "description": "Breaded chicken tenders with fries and ketchup."},
+          {"item": "Chocolate lava cake", "price": 14, "description": "Warm chocolate cake with vanilla bean ice cream."}
+        ]
+      },
+      {
+        "id": "late_night",
+        "hours": {"open": "21:00", "close": "23:00"},
+        "menu": [
+          {"item": "New England clam chowder", "price": 14, "description": "Creamy clam chowder with oyster crackers."},
+          {"item": "Grilled cheese sandwich", "price": 15, "description": "Cheddar and gruyere on sourdough with a side of chips."},
+          {"item": "Margherita flatbread", "price": 18, "description": "Tomato, fresh mozzarella and basil."},
+          {"item": "Chicken wings", "price": 17, "description": "Buffalo or barbecue wings with celery and ranch."},
+          {"item": "Chocolate chip cookies", "price": 9, "description": "Three warm cookies with a glass of milk."},
+          {"item": "Sparkling water", "price": 6, "description": "One-liter bottle of sparkling mineral water."}
+        ]
+      }
+    ]
+  },
+  "departments": [
+    {
+      "id": "housekeeping",
+      "hours": {"open": "08:00", "close": "22:00"},
+      "items": [
+        "bath towels",
+        "hand towels",
+        "extra pillows",
+        "toiletry kit",
+        "dental kit",
+        "crib",
+        "iron and board",
+        "phone charger"
+      ]
+    },
+    {
+      "id": "engineering",
+      "hours": "24/7",
+      "items": [
+        "AC or heating",
+        "TV",
+        "plumbing",
+        "lights",
+        "door lock"
+      ]
+    }
+  ],
+  "amenities": [
+    {
+      "id": "spa",
+      "hours": {"open": "09:00", "close": "19:00"},
+      "slot_minutes": [60, 90],
+      "services": [
+        {"service": "Swedish massage", "price": 160},
+        {"service": "Deep tissue massage", "price": 185},
+        {"service": "Sea salt body scrub", "price": 140},
+        {"service": "Coastal botanical facial", "price": 150}
+      ]
+    },
+    {
+      "id": "pool",
+      "hours": {"open": "07:00", "close": "22:00"},
+      "facts": {"heated_f": 82}
+    },
+    {
+      "id": "gym",
+      "hours": "24/7",
+      "access": "key card"
+    }
+  ],
+  "events": [
+    {"id": "sunset_wine_tasting", "name": "Sunset wine tasting", "day": "Friday", "time": "17:00", "location": "terrace"},
+    {"id": "tide_pool_walk", "name": "Tide-pool walk", "day": "Saturday", "time": "10:00", "location": "lobby"},
+    {"id": "lawn_yoga", "name": "Yoga", "day": "Sunday", "time": "09:00", "location": "lawn"}
+  ],
+  "policies": {
+    "checkout": "11:00",
+    "late_checkout": {"until": "13:00", "on_request": true},
+    "wifi": {
+      "network": "HarborPoint-Guest",
+      "password_hint": "printed on the key card sleeve"
+    }
+  },
+  "billing": {
+    "currency": "USD",
+    "tax_rate": 0.12,
+    "resort_fee_per_night": 35,
+    "tax_applies_to_resort_fee": true,
+    "room_rates": {
+      "king": 289,
+      "double_queen": 309,
+      "suite": 459
+    }
+  }
+}

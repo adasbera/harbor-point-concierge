@@ -1,0 +1,41 @@
+[project]
+name = "harbor-point-concierge"
+version = "0.1.0"
+description = "Multi-agent hotel concierge on the OpenAI Agents SDK, evaluated and monitored with W&B Weave"
+readme = "README.md"
+
+requires-python = ">=3.12"
+dependencies = [
+    "cwsandbox[wandb]>=1.14.2",
+    "numpy>=2.4.6",
+    "openai>=3.59.0",
+    "openai-agents>=0.26.0",
+    "presidio-analyzer>=2.2.366",
+    "presidio-anonymizer>=2.2.366",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "weave>=0.54.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "concierge"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+report = [
+    "wandb-workspaces>=0.4.13",
+]
+train = [
+    "openpipe-art>=0.5.18",
+]
+
+[tool.pytest.ini_options]
+# evals/ is a top-level package run with `python -m evals.<name>` from the repo root; give pytest the same path.
+pythonpath = ["."]
